@@ -1,0 +1,46 @@
+[gd_scene format=3 uid="uid://cs13upcf7ifhd"]
+
+[ext_resource type="Script" uid="uid://djcwt44jpvnr4" path="res://scenes/ending_screen.gd" id="1_61pod"]
+[ext_resource type="Texture2D" uid="uid://buj0weuvkwfbn" path="res://JEST-MATE-Logo.png" id="2_4vp0n"]
+[ext_resource type="Script" uid="uid://658stc67dhgt" path="res://scripts/mueve_el_bote.gd" id="3_jkwpc"]
+[ext_resource type="FontFile" uid="uid://1llfrbydqgiv" path="res://fonts/Parkir Liar.ttf" id="3_t4ahs"]
+
+[node name="EndingScreen" type="Node2D" unique_id=1715423626]
+script = ExtResource("1_61pod")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=181567353]
+position = Vector2(0, -96)
+scale = Vector2(6, 6)
+texture = ExtResource("2_4vp0n")
+centered = false
+script = ExtResource("3_jkwpc")
+
+[node name="Label" type="Label" parent="." unique_id=2121312037]
+offset_left = 768.0
+offset_top = 512.0
+offset_right = 943.0
+offset_bottom = 535.0
+theme_override_colors/font_color = Color(1, 0.5372549, 0.85490197, 1)
+theme_override_fonts/font = ExtResource("3_t4ahs")
+text = "You must leave now"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Node2D" type="Node2D" parent="." unique_id=1287811160]
+script = ExtResource("3_jkwpc")
+amplitud = 7.5
+velocidad = 1.75
+
+[node name="Label2" type="Label" parent="Node2D" unique_id=326394130]
+offset_left = 304.0
+offset_top = 336.0
+offset_right = 627.0
+offset_bottom = 424.0
+theme_override_colors/font_color = Color(1, 0.5372549, 0.85490197, 1)
+theme_override_colors/font_outline_color = Color(0.43529412, 0.07058824, 1, 1)
+theme_override_constants/outline_size = 16
+theme_override_fonts/font = ExtResource("3_t4ahs")
+theme_override_font_sizes/font_size = 48
+text = "By ZFlakes"
+horizontal_alignment = 1
+vertical_alignment = 1
